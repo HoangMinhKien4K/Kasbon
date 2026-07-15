@@ -1,0 +1,14 @@
+import { created, fromError } from '@/server/lib/http';
+import { cashOut } from '@/server/service/ewa.service';
+
+export const dynamic = 'force-dynamic';
+
+export async function POST(_req: Request, { params }: { params: Promise<{ id: string }> }) {
+  try {
+    const { id } = await params;
+    const data = await cashOut(id);
+    return created(data);
+  } catch (err) {
+    return fromError(err);
+  }
+}
