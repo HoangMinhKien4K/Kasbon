@@ -1,0 +1,40 @@
+# Earned Wage Access / Salary Advance
+
+An earned-wage advance workflow that coordinates eligibility, repayment, and Stellar settlement.
+
+## Demo links
+
+- Live demo: https://kasbon-025.vercel.app
+- Public repository: https://github.com/HoangMinhKien4K/Kasbon
+
+The public preview uses safe in-memory demo data when no database variables are configured. It does not sign a wallet transaction or transfer real funds.
+
+## Screenshots
+
+![Kasbon landing page](screen-shot/01-landing.png)
+
+![Employer dashboard](screen-shot/02-dashboard.png)
+
+![Pull advance flow](screen-shot/03-pull-advance.png)
+
+![Mobile dashboard](screen-shot/04-mobile-dashboard.png)
+
+## Stellar surface
+
+- Horizon payment intent and repayment proof
+- Soroban policy/state boundary for advance lifecycle
+- Keeper for due dates and expiry, without custody of funds
+
+## Readiness status
+
+This repository is in hackathon readiness hardening. Simulated release and cash-out paths are disabled on public network configuration. No mainnet claim is made.
+
+See [`docs/MAINNET_READINESS.md`](docs/MAINNET_READINESS.md).
+
+## Local demo
+
+Run `npm install && npm run dev` for the local demo. Without database variables, the app automatically uses the safe in-memory demo store. For a database-backed testnet setup, configure `.env.example` and use the seed scripts. Never store private keys in the app or repository.
+
+## Mainnet gate
+
+Mainnet requires real eligibility policy, external signing, exact Horizon reconciliation, repayment idempotency, and provider/legal review for any off-chain cash-out.

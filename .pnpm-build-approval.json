@@ -1,0 +1,1 @@
+{"allowedDeprecatedVersions":{},"allowedNonApplicableVersions":{},"ignoredBuilds":["esbuild@0.18.20","esbuild@0.25.12","esbuild@0.28.1","sharp@0.34.5"],"allowedToRunScripts":[{"name":"esbuild","version":"0.18.20","hash":""},{"name":"esbuild","version":"0.25.12","hash":""},{"name":"esbuild","version":"0.28.1","hash":""},{"name":"sharp","version":"0.34.5","hash":""}]}
