@@ -1,0 +1,27 @@
+{
+  "projectId": "025",
+  "contractName": "kasbon-wage-policy-contract",
+  "sdkVersion": "27.0.2",
+  "wasmPath": "contracts/wage-policy/target/wasm32v1-none/release/kasbon_wage_policy_contract.wasm",
+  "wasmSha256": "7a9a5ded33942df829b3de4726ae27fc487ef56715db40759bf1f08590542535",
+  "local": {
+    "status": "implemented",
+    "testsPassed": 2,
+    "flows": [
+      "fund_pool -> register_worker -> accrue -> draw -> repay -> close",
+      "draw/repayment idempotency and outstanding-balance checks"
+    ]
+  },
+  "testnet": {
+    "status": "not-deployed",
+    "contractId": null,
+    "wasmUploadTxHash": null,
+    "deploymentTxHash": null
+  },
+  "mainnet": {
+    "status": "not-deployed",
+    "contractId": null,
+    "wasmUploadTxHash": null,
+    "deploymentTxHash": null
+  }
+}
