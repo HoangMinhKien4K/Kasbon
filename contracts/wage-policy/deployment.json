@@ -3,7 +3,7 @@
   "contractName": "kasbon-wage-policy-contract",
   "sdkVersion": "27.0.2",
   "wasmPath": "contracts/wage-policy/target/wasm32v1-none/release/kasbon_wage_policy_contract.wasm",
-  "wasmSha256": "7a9a5ded33942df829b3de4726ae27fc487ef56715db40759bf1f08590542535",
+  "wasmSha256": "bba9339f4e4018e459c1f8f1ab34d2a41e6ad980f508f9aceef650660fb5e23d",
   "local": {
     "status": "implemented",
     "testsPassed": 2,
