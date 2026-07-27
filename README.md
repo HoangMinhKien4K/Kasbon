@@ -27,7 +27,10 @@ The public preview uses safe in-memory demo data when no database variables are 
 
 ## Readiness status
 
-This repository is in hackathon readiness hardening. Simulated release and cash-out paths are disabled on public network configuration. No mainnet claim is made.
+The Soroban wage-policy contract is deployed and initialized on Stellar Mainnet. The public preview remains a safe demo; fund, worker, accrual, draw, and repayment calls require an external wallet signature and real Mainnet liquidity.
+
+- Contract: `CDJHVU4UELYUE6D3CFBS2IXJF75PLM56ZSKB7RDNH4AXKLQBJJY4OJOL`
+- Initialize transaction: `20c0adc88b7551773e06f65789eac21878f6643b892cdb8f19b4f501588abedc`
 
 See [`docs/MAINNET_READINESS.md`](docs/MAINNET_READINESS.md).
 

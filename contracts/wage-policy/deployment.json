@@ -19,9 +19,12 @@
     "deploymentTxHash": null
   },
   "mainnet": {
-    "status": "deployed",
+    "status": "deployed-and-initialized",
     "contractId": "CDJHVU4UELYUE6D3CFBS2IXJF75PLM56ZSKB7RDNH4AXKLQBJJY4OJOL",
     "wasmUploadTxHash": "dc8ef62b472f77b4f3c201e93e00c601bacb80f505c69bd453753c975856bd16",
-    "deploymentTxHash": "6fade692a508f811d234164702ea414616f98c4f70a6a1125207a74d18586ba8"
+    "deploymentTxHash": "6fade692a508f811d234164702ea414616f98c4f70a6a1125207a74d18586ba8",
+    "initializeTxHash": "20c0adc88b7551773e06f65789eac21878f6643b892cdb8f19b4f501588abedc",
+    "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+    "network": "mainnet"
   }
 }
