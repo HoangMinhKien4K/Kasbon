@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { displayUsdc, formatDateTime, truncateAddr } from '@/lib/utils';
+import { MainnetDrawAction } from './MainnetDrawAction';
 
 type Employer = {
   id: string;
@@ -427,7 +428,7 @@ export function DashboardClient({ initialEmployers }: { initialEmployers: Employ
                                 }}
                                 disabled={BigInt(worker.availableUsdc) <= 0n}
                               >
-                                Tarik Kasbon
+                                Demo only · Tarik Kasbon
                               </Button>
                             </div>
 
@@ -539,6 +540,7 @@ export function DashboardClient({ initialEmployers }: { initialEmployers: Employ
                         </div>
                       ))}
                     </div>
+                    <div className="p-4"><MainnetDrawAction workerAddress={selectedWorker.stellarAddress} /></div>
                   </div>
                 )}
               </>
