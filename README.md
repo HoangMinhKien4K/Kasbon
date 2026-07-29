@@ -6,8 +6,12 @@ An earned-wage advance workflow that coordinates eligibility, repayment, and Ste
 
 - Live demo: https://kasbon-025.vercel.app
 - Public repository: https://github.com/HoangMinhKien4K/Kasbon
+- Mainnet contract: [`CDJHVU4UELYUE6D3CFBS2IXJF75PLM56ZSKB7RDNH4AXKLQBJJY4OJOL`](https://stellar.expert/explorer/public/contract/CDJHVU4UELYUE6D3CFBS2IXJF75PLM56ZSKB7RDNH4AXKLQBJJY4OJOL)
+- Latest functional transaction: [`fc1511ff…16471`](https://stellar.expert/explorer/public/tx/fc1511ff8bd9bbfb86dc0454e6f607138416d1acf4453b0dac7edcced4616471)
 
-The public preview uses safe in-memory demo data when no database variables are configured. It does not sign a wallet transaction or transfer real funds.
+The public preview uses safe in-memory demo data when no database variables are configured. Its
+Mainnet action prepares a transaction for the connected wallet; the wallet remains responsible for
+reviewing and signing it.
 
 ## Screenshots
 
@@ -43,6 +47,8 @@ See [`docs/MAINNET_READINESS.md`](docs/MAINNET_READINESS.md).
 
 Run `npm install && npm run dev` for the local demo. Without database variables, the app automatically uses the safe in-memory demo store. For a database-backed testnet setup, configure `.env.example` and use the seed scripts. Never store private keys in the app or repository.
 
-## Mainnet gate
+## Production boundaries
 
-Mainnet requires real eligibility policy, external signing, exact Horizon reconciliation, repayment idempotency, and provider/legal review for any off-chain cash-out.
+The contract and wallet-signing path are live. Production use still requires a real eligibility
+policy, exact Horizon reconciliation, repayment idempotency, and provider/legal review for any
+off-chain cash-out.
